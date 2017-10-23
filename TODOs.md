@@ -4,10 +4,14 @@ _This is a brief TODO checklist:_
 
 '+' implies 'Done'.
 
+***
+
 **Menu**:
-* string items: convert '~' to /home/<username>
-* put DEBUG in the config menu
-* "Location of source tree target" : make Static Analysis menu depend on this being populated
+  * string items: convert '~' to /home/<username>
+  * put DEBUG in the config menu
+  * "Location of source tree target" : make Static Analysis menu depend on this being populated
+
+***
 
 * console-mode only: avoid using xterm then..
 
