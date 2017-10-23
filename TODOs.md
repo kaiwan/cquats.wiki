@@ -16,9 +16,9 @@ _This is a brief TODO checklist:_
 * console-mode only: avoid using xterm then..
 
 * \+ perf rec&rep: place output report in appropriate folder
-  * a menu entry to configure 'report' folder?
+  * \+ a menu entry to configure 'report' folder?
 
-* coccinelle:spatch on FC 26 issues
+* coccinelle:spatch on FC 26 issues [filed under 'Issues']
 
 * \+ Strip out menu.sh 
 * \+ 'run' script only
