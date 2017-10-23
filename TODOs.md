@@ -2,7 +2,7 @@
 
 _This is a brief TODO checklist:_
 
-'+' implies 'Done'.
+~~strikethrough implies 'Done'.~~
 
 ***
 
@@ -15,12 +15,12 @@ _This is a brief TODO checklist:_
 
 * console-mode only: avoid using xterm then..
 
-* \+ perf rec&rep: place output report in appropriate folder
-  * \+ a menu entry to configure 'report' folder?
+* ~~perf rec&rep: place output report in appropriate folder~~
+  * ~~a menu entry to configure 'report' folder~~
 
 * coccinelle:spatch on FC 26 issues [filed under 'Issues']
 
-* \+ Strip out menu.sh 
-* \+ 'run' script only
+* ~~Strip out menu.sh~~ 
+* ~~'run' script only~~
  
 
