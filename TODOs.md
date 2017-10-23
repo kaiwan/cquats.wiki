@@ -5,7 +5,7 @@
 ***
 
 * Menu:
-  * string items: convert '~' to /home/\<username\>
+  * ~~string items: convert '~' to /home/\<username\>~~
   * put DEBUG in the config menu
   * "Location of source tree target" : make Static Analysis menu depend on this being populated
 
