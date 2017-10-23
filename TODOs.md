@@ -1,17 +1,13 @@
-**Welcome to the cquats wiki!**
+## _CQuATS :: this is a brief TODO checklist:_
 
-_This is a brief TODO checklist:_
-
-~~strikethrough implies 'Done'.~~
+~~strikethrough implies 'Done' of course~~
 
 ***
 
-**Menu**:
+* Menu:
   * string items: convert '~' to /home/<username>
   * put DEBUG in the config menu
   * "Location of source tree target" : make Static Analysis menu depend on this being populated
-
-***
 
 * console-mode only: avoid using xterm then..
 
@@ -22,5 +18,6 @@ _This is a brief TODO checklist:_
 
 * ~~Strip out menu.sh~~ 
 * ~~'run' script only~~
- 
+
+***
 
