@@ -5,6 +5,7 @@ _This is a brief TODO list:_
 '+' implies 'Done'.
 
 * in menu- conv '~' to /home/<username>
+* put DEBUG in the config menu
 
 * console-mode only: avoid using xterm then..
 
