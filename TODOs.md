@@ -6,10 +6,10 @@
 
 * Menu:
   * ~~string items: convert '~' to /home/\<username\>~~
-  * put DEBUG in the config menu
+  * ~~put DEBUG, DUMMY_RUN in the config menu~~
   * ~~"Location of source tree target" : make Static Analysis menu depend on this being populated~~
 
-* console-mode only: avoid using xterm then..
+* console-mode only: must avoid using xterm app then..
 
 * ~~perf rec&rep: place output report in appropriate folder~~
   * ~~a menu entry to configure 'report' folder~~
