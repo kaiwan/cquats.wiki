@@ -4,6 +4,8 @@
 
 ***
 
+* cross-compiled tools/ : to run on other hw platforms (ARM/MIPS/PPC)
+
 * Menu:
   * ~~string items: convert '~' to /home/\<username\>~~
   * ~~put DEBUG, DUMMY_RUN in the config menu~~
