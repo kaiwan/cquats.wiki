@@ -13,6 +13,10 @@
 
 * console-mode only: must avoid using xterm app then..
 
+* log: echo'ed titles are sometimes like this:
+"[32m [34m(B[m[30m[43m[1m[+] RUNNING: 1 of 1 ::"
+get rid of the special chars by just doing a regular - not color - echo to the logs
+
 * ~~perf rec&rep: place output report in appropriate folder~~
   * ~~a menu entry to configure 'report' folder~~
 
