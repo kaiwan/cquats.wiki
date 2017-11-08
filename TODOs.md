@@ -12,6 +12,7 @@
   * ~~"Location of source tree target" : make Static Analysis menu depend on this being populated~~
 
 * console-mode only: must avoid using xterm app then..
+* recheck all the 'TODO' / 'RELOOK' 's in the code
 
 * log: echo'ed titles are sometimes like this:
 "[32m [34m(B[m[30m[43m[1m[+] RUNNING: 1 of 1 ::"
