@@ -23,6 +23,9 @@ get rid of the special chars by just doing a regular - not color - echo to the l
 
 * coccinelle:spatch on FC 26 issues [filed under 'Issues']
 
+* apps/packages required installed
+  * CentOS does not seem to have 'spatch' (?)
+
 * ~~Strip out menu.sh~~ 
 * ~~'run' script only~~
 
